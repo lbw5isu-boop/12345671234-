@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clash Royale guide with tips, strategies, and official download links.">
+  <title>Clash Royale Guide</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #ffcc00;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #333;
+      overflow: hidden;
+    }
+    nav a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #575757;
+    }
+    main {
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #ff6600;
+    }
+    .links a {
+      display: inline-block;
+      margin: 10px 0;
+      color: #0066ff;
+      text-decoration: none;
+    }
+    .links a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Clash Royale Guide</h1>
+    <p>Tips, Strategies, and Official Download Links</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tips">Tips</a>
+    <a href="#download">Download</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Welcome!</h2>
+      <p>This is your one-stop guide for Clash Royale. Learn strategies, tips, and tricks to improve your gameplay!</p>
+    </section>
+
+    <section id="tips">
+      <h2>Top Tips</h2>
+      <ul>
+        <li>Balance your deck between offense and defense.</li>
+        <li>Always know your elixir count.</li>
+        <li>Counter your opponent’s cards smartly.</li>
+        <li>Join a clan to get extra practice and rewards.</li>
+      </ul>
+    </section>
+
+    <section id="download">
+      <h2>Official Downloads</h2>
+      <div class="links">
+        <a href="https://apps.apple.com/us/app/clash-royale/id1053012308" target="_blank">Download on App Store</a><br>
+        <a href="https://play.google.com/store/apps/details?id=com.supercell.clashroyale" target="_blank">Download on Google Play</a><br>
+        <a href="https://supercell.com/en/games/clashroyale/" target="_blank">Official Website</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Clash Royale Guide | Safe and Legal Content</p>
+  </footer>
+</body>
+</html>
